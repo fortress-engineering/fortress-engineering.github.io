@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Fortress Engineering</title>
+    <meta name="description" content="Explore software fortification, verifiable correctness and maintenance independence through the draft Fortress Engineering Standard, certification and benchmarks.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://fortress-engineering.github.io/">
+    <link rel="icon" href="/emblem.png" type="image/png">
+    <link rel="stylesheet" href="/site.css">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fortress Engineering">
+    <meta property="og:title" content="Fortress Engineering">
+    <meta property="og:description" content="Explore software fortification, verifiable correctness and maintenance independence through the draft Fortress Engineering Standard, certification and benchmarks.">
+    <meta property="og:url" content="https://fortress-engineering.github.io/">
+    <meta property="og:image" content="https://fortress-engineering.github.io/emblem.png">
+    <meta property="og:image:alt" content="Fortress Engineering emblem">
+    <meta name="twitter:card" content="summary">
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main navigation">
+        <a href="#top" class="brand">
+          <img src="/emblem.png" width="48" height="48" alt="">
+          Fortress Engineering
+        </a>
+        <div class="links">
+          <a href="#principles">Principles</a>
+          <a href="#work">Projects</a>
+          <a class="link" href="https://github.com/fortress-engineering">GitHub <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="hero">
+        <div class="wrap spread">
+          <div class="lede">
+            <p class="eyebrow">Software fortification</p>
+            <h1>Software built <span>for change.</span></h1>
+            <p class="summary">Fortress Engineering develops standards and tools to help the next maintainer understand a system, change it safely and verify that it still works.</p>
+            <div class="actions">
+              <a class="cta" href="#principles">Our principles <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+              <a class="link" href="https://github.com/fortress-engineering/fortress">Explore Fortress <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+            </div>
+          </div>
+          <img class="drawing" src="/fortress.svg" width="580" height="496" alt="">
+        </div>
+      </div>
+
+      <section class="wrap section" id="principles" aria-labelledby="title-principles">
+        <h2 id="title-principles">Engineering principles</h2>
+        <div class="principles">
+          <article>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="M20 3 35 9v10q0 11-15 18Q5 30 5 19V9Z"/><path d="m12 19 6 6L29 13"/></svg>
+            <h3>Verifiable correctness</h3>
+            <p>State what the software must do. Link each requirement to a check that another engineer can repeat, and record what remains unverified.</p>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><path d="m20 4 17 9-17 9-17-9Zm-17 16 17 9 17-9M3 27l17 9 17-9"/></svg>
+            <h3>Logical reduction</h3>
+            <p>Break complex decisions into smaller rules with clear boundaries. A maintainer should be able to reason about a change one rule at a time.</p>
+          </article>
+          <article>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 40 40"><circle cx="10" cy="8" r="4"/><circle cx="10" cy="32" r="4"/><circle cx="30" cy="8" r="4"/><path d="M10 12v16m20-16v3a7 7 0 0 1-7 7H10m6-6-6 6 6 6"/></svg>
+            <h3>Maintenance independence</h3>
+            <p>Keep intent, constraints and evidence with the code. The goal is maintainability even when the original authors are no longer available.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="title-work">
+        <div class="wrap section">
+          <h2 id="title-work">Projects in development</h2>
+          <article>
+            <h3>Engineering Standard</h3>
+            <p>The draft Fortress Engineering Standard brings architecture, contracts, tests and ownership together. The Fortress project is developing tools to check a repository against those requirements.</p>
+            <a class="link" href="https://github.com/fortress-engineering/fortress">Fortress repository <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          </article>
+          <article>
+            <h3>Certification framework</h3>
+            <p>The framework aims to show which requirements a specific revision meets and what evidence supports each finding. Stable 1.0 certification is still a goal.</p>
+            <a class="link" href="https://github.com/fortress-engineering">Project overview <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          </article>
+          <article>
+            <h3>Benchmarking initiative</h3>
+            <p>How reliably can engineers make a correct change, and what does it cost? The public benchmark describes a method for comparing approaches. The question remains open.</p>
+            <a class="link" href="https://github.com/fortress-engineering/benchmark">Benchmark method <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <span>Fortress Engineering</span>
+        <a href="https://github.com/fortress-engineering/.github">Community</a>
+        <a href="https://github.com/fortress-engineering/website">Documentation project</a>
+        <a class="link" href="https://github.com/fortress-engineering">GitHub <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      </div>
+    </footer>
+  </body>
+</html>
